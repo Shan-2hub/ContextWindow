@@ -1,0 +1,31 @@
+{
+  "step_limit": {
+    "status": "STOPPED",
+    "message": "STEP_LIMIT: stopped after max_steps=3"
+  },
+  "timeout": {
+    "status": "TIMEOUT_FIRED",
+    "elapsed_ms": 34.209,
+    "message": "TIMEOUT_FIRED: exceeded 0.030s"
+  },
+  "retry": {
+    "status": "RECOVERED",
+    "attempts": 3,
+    "backoff_seconds": [
+      0.05,
+      0.1
+    ],
+    "result": "recovered"
+  },
+  "token_budget": {
+    "status": "REJECTED",
+    "message": "BUDGET_REJECTED: 1201 > 1200"
+  },
+  "validation": {
+    "status": "QUARANTINED",
+    "reason": "answer must be non-empty text",
+    "raw_payload_stored": false,
+    "file": "traces/quarantine/invalid_output_quarantined.json"
+  },
+  "secret_scan": "SECRET_SCAN: no hard-coded API keys detected"
+}
