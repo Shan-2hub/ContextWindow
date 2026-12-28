@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: context-window-topic2
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: python -m pip install -r requirements.txt && python -m pytest -q && python scripts/run_all.py && python scripts/guardrail_evidence.py && python scripts/secret_scan.py
+    startCommand: python web_app.py
+    healthCheckPath: /healthz
+    autoDeploy: true
