@@ -1,0 +1,18 @@
+Successful Windows PowerShell validation (2026-12-28)
+Python 3.11; tiktoken backend: real o200k_base; context ceiling 2048; completion reserve 256.
+
+Rolling summary: 200 turns; 164 evicted; 36 retained; max reserved=2048; 0 overflow errors; 0.606915 seconds.
+Sliding window only: 200 turns; 159 evicted; 41 retained; max reserved=2042; 0 overflow errors; 0.683660 seconds.
+Recall comparison: truncation-only 0/5; rolling summary 5/5; +100 percentage points. Synthetic exact-match recall, not human or LLM judged.
+Chart: reports/quality_delta.png
+
+Guardrails:
+- Step limit: STOPPED after max_steps=3
+- Timeout: TIMEOUT_FIRED at 0.030 seconds (observed 34.209 ms)
+- Retry: RECOVERED after 3 attempts; backoff 0.05 and 0.10 seconds
+- Token budget: REJECTED 1201 > 1200
+- Validation: QUARANTINED; answer must be non-empty text; raw payload not stored
+- Secret scan: no hard-coded API keys detected
+
+pytest: 17 passed in 0.99s
+OpenAI API key: not required; no hosted model/API request is made.
