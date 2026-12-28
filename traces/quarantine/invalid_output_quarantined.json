@@ -1,6 +1,6 @@
 {
   "status": "QUARANTINED",
   "reason": "answer must be non-empty text",
-  "sha256": "stored-in-local-user-run",
+  "sha256": "4893632c97836743003dfb8bc50223701f920c59ff037d9977f046d16836c9cc",
   "raw_payload_stored": false
 }
