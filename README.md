@@ -2,6 +2,10 @@
 
 A practical Python context manager that keeps system instructions, a rolling conversation memo, retained history and the expected completion reserve inside a hard token ceiling.
 
+## Live deployment
+
+The static results dashboard is deployed at **https://context-window-topic2.vercel.app**. It is an evidence showcase, not a hosted Python context engine or chat API. The Python implementation, scripts and tests remain in this repository and run locally using the commands below.
+
 ## Assessment tasks
 
 1. **Window accounting** — compute used/free tokens for system + summary + history + expected completion.
